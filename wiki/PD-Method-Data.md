@@ -68,7 +68,7 @@ v_{\text{density},e}=\min\!\left(\frac{\ln(|\mathcal{E}|_{\text{indep},e}+2)}{\l
 with Mahalanobis-type kernel $`K_{es}=e^{-0.5 d_{es}^2}`$ and anisotropic distance
 
 ```math
-d_{es,j}^2=\begin{cases}\dfrac{(x_{e,j}-x_{s,j})^2}{\sigma_{e,j,\text{eff}}^2+\sigma_{s,j,\text{eff}}^2+\sigma_{\text{repro},j}^2} & \text{linear-scale } j\\\\[2ex] \dfrac{(\ln x_{e,j}-\ln x_{s,j})^2}{(\sigma_{e,j,\text{eff}}/x_{e,j})^2+(\sigma_{s,j,\text{eff}}/x_{s,j})^2+(\sigma_{\text{repro},j}/x_{s,j})^2} & \text{log-scale } j\end{cases}
+d_{es,j}^2=\begin{cases}\dfrac{(x_{e,j}-x_{s,j})^2}{\sigma_{e,j,\text{eff}}^2+\sigma_{s,j,\text{eff}}^2+\sigma_{\text{repro},j}^2} & \text{linear-scale } j\\[2ex] \dfrac{(\ln x_{e,j}-\ln x_{s,j})^2}{(\sigma_{e,j,\text{eff}}/x_{e,j})^2+(\sigma_{s,j,\text{eff}}/x_{s,j})^2+(\sigma_{\text{repro},j}/x_{s,j})^2} & \text{log-scale } j\end{cases}
 ```
 
 where $`\sigma_{e,j,\text{eff}}=\sigma_{E,j}/v_{\text{plot},E}`$. Unstated uncertainties contribute zero variance, delegating to the reproducibility floor ($`\sigma_\text{repro}=\sigma_\text{floor}`$ for linear scale; $`\max(0.01x_s,\sigma_\text{floor})`$ for log scale).

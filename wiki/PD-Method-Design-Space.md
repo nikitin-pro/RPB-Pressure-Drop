@@ -44,7 +44,7 @@ Linear scaling is used where a unit difference at the lower bound is as physical
 Physical values are then mapped by scaling regime:
 
 ```math
-x_{i,j}=\begin{cases}x_j^{\min}+\tilde{u}_{i,j}(x_j^{\max}-x_j^{\min}) & \text{linear}\\\\ 10^{\log_{10}x_j^{\min}+\tilde{u}_{i,j}(\log_{10}x_j^{\max}-\log_{10}x_j^{\min})} & \text{logarithmic}\end{cases}
+x_{i,j}=\begin{cases}x_j^{\min}+\tilde{u}_{i,j}(x_j^{\max}-x_j^{\min}) & \text{linear}\\ 10^{\log_{10}x_j^{\min}+\tilde{u}_{i,j}(\log_{10}x_j^{\max}-\log_{10}x_j^{\min})} & \text{logarithmic}\end{cases}
 ```
 
 Dependent parameters are ratios of base features: the sampled coordinate sets the ratio, multiplied by the base feature at the same point ($`L/D\to L`$, $`D_p/D\to D_p`$).

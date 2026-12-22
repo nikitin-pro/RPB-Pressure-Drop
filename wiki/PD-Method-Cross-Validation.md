@@ -51,7 +51,7 @@ followed by statistical whitening $`\xi_{i,j}=[L^{-1}(\psi_i-\bar\psi)]_j`$ with
 **Score.** With expected direction $`s_r`$:
 
 ```math
-v_{A,i,r}^{(m)}=\begin{cases}1 & s_r\rho_i\ge-\rho_\text{flat}\\\\ \dfrac{s_r\rho_i+\rho_0}{\rho_0-\rho_\text{flat}} & -\rho_0<s_r\rho_i<-\rho_\text{flat}\\\\ 0 & s_r\rho_i\le-\rho_0\end{cases}
+v_{A,i,r}^{(m)}=\begin{cases}1 & s_r\rho_i\ge-\rho_\text{flat}\\ \dfrac{s_r\rho_i+\rho_0}{\rho_0-\rho_\text{flat}} & -\rho_0< s_r\rho_i<-\rho_\text{flat}\\ 0 & s_r\rho_i\le-\rho_0\end{cases}
 ```
 
 with $`\rho_0=0.5`$ (strong contradiction) and $`\rho_\text{flat}=1/\sqrt{|\mathcal{N}_{\text{nb},i}|-1}`$ (self-adapting noise floor). Per-rule scores combine as the worst violation $`v_{A,i}^{(m)}=\min_r v_{A,i,r}^{(m)}`$ (neutral 1 where no rule scores), applied once as $`v_i^{(m)}\leftarrow v_i^{(m)}\cdot v_{A,i}^{(m)}`$.
@@ -75,7 +75,7 @@ Each model is evaluated at in-scope independent experimental/CFD points. Per-poi
 Non-finite in-scope predictions get $`q_e=0`$; accurate predictions approach 1; severely wrong finite predictions give $`q_e<0`$. Dataset vote weight $`w_E=\min(1,\kappa v_E)`$ with $`\kappa=\min(1/\max_E v_E,\,1.25)`$; per-point weight $`w_e=w_{E(s)}/n_s`$ prevents large-dataset dominance. The model score is the weighted median:
 
 ```math
-v_{\mathrm{exp}}^{(m)}=\operatorname{wmedian}_{e\in\mathcal{E}_m}(q_e^{(m)},w_e).
+v_{\mathrm{exp}}^{(m)}=\mathrm{wmedian}_{e\in\mathcal{E}_m}(q_e^{(m)},w_e).
 ```
 
 $`v_\text{exp}`$ may be negative (clipped at zero when used as a network target). With no independent in-scope data, $`v_\text{exp}^{(m)}`$ falls back to the median $`v_\text{exp}`$ of scored models if data occupy $`\ge20\%`$ of the design space, else $`0.5`$. Occupancy is the share of $`3^{|\mathcal{J}|}=3^6`$ equal-population cells containing $`\ge1`$ data point.
@@ -87,7 +87,7 @@ $`v_\text{exp}`$ may be negative (clipped at zero when used as a network target)
 The candidate set holds every model above the absolute threshold $`\tau=0.5`$:
 
 ```math
-C_i=\{m:v_i^{(m)}\ge\tau\}, \qquad m_i^*=\operatorname*{arg\,max}_{m\in C_i}v_i^{(m)}.
+C_i=\{m:v_i^{(m)}\ge\tau\}, \qquad m_i^*=\mathop{\mathrm{arg\,max}}_{m\in C_i}v_i^{(m)}.
 ```
 
 Exact ties break by higher physics validity, larger input-context size, then later publication year. The final validity is clipped, $`v_i=\text{clip}(v_i^{(m^*)},0,1)`$, while the physics-only score $`v_{\mathrm{phys},i}^{(m^*)}`$ is retained separately for baseline weighting. There is no relative winner band and no consensus or neighborhood-support factor.
