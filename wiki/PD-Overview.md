@@ -27,7 +27,7 @@ The framework does not introduce a new correlation. Instead, it cross-checks the
 
 ## License
 
-This project is licensed under the Apache 2.0 License — see the [LICENSE](LICENSE) file for details.
+This project is licensed under the Apache 2.0 License — see the [LICENSE.txt](https://github.com/nikitin-pro/RPB-Pressure-Drop/blob/main/LICENSE.txt) file for details.
 
 ## Citation
 
