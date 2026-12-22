@@ -7,7 +7,7 @@ Practical guide to installing and running the framework.
 The project is managed with [uv](https://docs.astral.sh/uv/):
 
 ```bash
-git clone https://github.com/nikitin-pro/whr-optimization-framework.git
+git clone https://github.com/nikitin-pro/RPB-Pressure-Drop.git
 cd whr-optimization-framework
 uv sync
 ```
