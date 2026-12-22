@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+title: WHR Optimization Framework
+message: >-
+  If you use this software, please cite it using the
+  metadata from this file.
+type: software
+authors:
+  - given-names: Maxim
+    family-names: Nikitin
+    email: maxim.nikitin@gtiit.edu.cn
+    orcid: 'https://orcid.org/0000-0002-2535-6076'
+    affiliation: Guangdong Technion-Israel Institute of Technology
+identifiers:
+  - type: doi
+    value: '10.5281/zenodo.20756923'
+repository-code: 'https://github.com/nikitin-pro/whr-optimization-framework'
+abstract: >-
+  This framework compiles and synthesizes experimental and
+  analytical data on pressure drop in randomly packed beds.
+  This synthesis automatically detects gaps in existing data
+  to guide future experimental or numerical studies.
+  Ultimately, the processed data serves as a training
+  dataset for a surrogate neural network model designed for
+  engineering and optimizing packed bed designs.
+keywords:
+  - "pressure drop"
+  - optimization
+  - "packed beds"
+  - "neural network"
+  - dataset
+  - "experimental data"
+license: Apache-2.0
+version: 1.0.0
+date-released: '2026-12-22'
