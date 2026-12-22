@@ -1,4 +1,4 @@
-# Cross-validation framework for dry randomly packed beds
+# Cross-validation framework for pressure drop in dry randomly packed beds
 
 [![DOI](https://zenodo.org/badge/github/1506707035.svg)](https://doi.org/10.5281/zenodo.25519257)
 
@@ -57,4 +57,4 @@ Apache 2.0 — see [LICENSE.txt](LICENSE.txt).
 
 If you use this framework in your research, please cite:
 
-> Nikitin, M. (2026). Cross-validation framework for dry randomly packed beds (Version v1.0). Zenodo. DOI: [10.5281/zenodo.25519257](https://doi.org/10.5281/zenodo.25519257)
+> Nikitin, M. (2026). Cross-validation framework for pressure drop in dry randomly packed beds (Version v1.0). Zenodo. DOI: [10.5281/zenodo.25519257](https://doi.org/10.5281/zenodo.25519257)
