@@ -1,7 +1,5 @@
 # Overview
 
-<!-- Mockup: skeleton only, no contents list — navigation is via the sidebar. -->
-
 [![DOI](https://zenodo.org/badge/DOI.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
 
 A computational framework for pressure drop estimation in dry randomly packed beds.
@@ -27,7 +25,7 @@ The framework does not introduce a new correlation. Instead, it cross-checks the
 
 ## License
 
-This project is licensed under the Apache 2.0 License — see the [LICENSE.txt](https://github.com/nikitin-pro/RPB-Pressure-Drop/blob/main/LICENSE.txt) file for details.
+This project is licensed under the Apache 2.0 License — see the [LICENSE](https://github.com/nikitin-pro/RPB-Pressure-Drop/blob/main/LICENSE) file for details.
 
 ## Citation
 
