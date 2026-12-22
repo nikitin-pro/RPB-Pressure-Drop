@@ -51,7 +51,7 @@ followed by statistical whitening $`\xi_{i,j}=[L^{-1}(\psi_i-\bar\psi)]_j`$ with
 **Score.** With expected direction $`s_r`$:
 
 ```math
-v_{A,i,r}^{(m)}=\begin{cases}1 & s_r\rho_i\ge-\rho_\text{flat}\\ \dfrac{s_r\rho_i+\rho_0}{\rho_0-\rho_\text{flat}} & -\rho_0<s_r\rho_i<-\rho_\text{flat}\\ 0 & s_r\rho_i\le-\rho_0\end{cases}
+v_{A,i,r}^{(m)}=\begin{cases}1 & s_r\rho_i\ge-\rho_\text{flat}\\\\ \dfrac{s_r\rho_i+\rho_0}{\rho_0-\rho_\text{flat}} & -\rho_0<s_r\rho_i<-\rho_\text{flat}\\\\ 0 & s_r\rho_i\le-\rho_0\end{cases}
 ```
 
 with $`\rho_0=0.5`$ (strong contradiction) and $`\rho_\text{flat}=1/\sqrt{|\mathcal{N}_{\text{nb},i}|-1}`$ (self-adapting noise floor). Per-rule scores combine as the worst violation $`v_{A,i}^{(m)}=\min_r v_{A,i,r}^{(m)}`$ (neutral 1 where no rule scores), applied once as $`v_i^{(m)}\leftarrow v_i^{(m)}\cdot v_{A,i}^{(m)}`$.
