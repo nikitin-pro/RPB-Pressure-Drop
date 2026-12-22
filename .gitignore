@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+exp_data/__pycache__/
+*.pyc
+.DS_Store
+.trae/
+.config_hash
+private/
+data/
+models/*.pt2
+models/*.pt
+sync-wiki.sh
+*.npz
+reports/report_images/coverage_profiles.csv

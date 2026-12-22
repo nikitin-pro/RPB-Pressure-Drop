@@ -1,0 +1,20 @@
+{
+  "schema": "dry-pressure-v2",
+  "n_raw": 4194304,
+  "n_cons": 685949,
+  "sobol_seed": 20260928,
+  "sobol_exponent": 22,
+  "input_names": [
+    "D",
+    "L",
+    "D_p",
+    "phi_s",
+    "\u03b5",
+    "U_s_G_in"
+  ],
+  "fingerprints": {
+    "config.py": "2d6bb7c0272c1628b2178e5c56e7a518a12581926870401424a84e9bbb243df9",
+    "src/design_space_utils.py": "cbcb9f437006c372ab96658c4c75b809677820236d1d6bd2426466fe477064bf",
+    "src/models_pressureDrop.py": "35d0e23129fc46eadd018432cfdb71d1293bac60e9979202883a5b78bd1351e4"
+  }
+}

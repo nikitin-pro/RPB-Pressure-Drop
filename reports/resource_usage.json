@@ -1,0 +1,278 @@
+{
+  "m=6: model evaluation": {
+    "wall_s": 0.36,
+    "peak_rss_gb": 0.129
+  },
+  "m=6: experimental data": {
+    "wall_s": 0.05,
+    "peak_rss_gb": 0.193
+  },
+  "m=6: cross-validation + A/HC/global scores": {
+    "wall_s": 0.28,
+    "peak_rss_gb": 0.195
+  },
+  "m=6: gap detection": {
+    "wall_s": 0.02,
+    "peak_rss_gb": 0.223
+  },
+  "m=7: model evaluation": {
+    "wall_s": 0.03,
+    "peak_rss_gb": 0.225
+  },
+  "m=7: experimental data": {
+    "wall_s": 0.04,
+    "peak_rss_gb": 0.225
+  },
+  "m=7: cross-validation + A/HC/global scores": {
+    "wall_s": 0.22,
+    "peak_rss_gb": 0.226
+  },
+  "m=7: gap detection": {
+    "wall_s": 0.01,
+    "peak_rss_gb": 0.24
+  },
+  "m=8: model evaluation": {
+    "wall_s": 0.03,
+    "peak_rss_gb": 0.24
+  },
+  "m=8: experimental data": {
+    "wall_s": 0.04,
+    "peak_rss_gb": 0.24
+  },
+  "m=8: cross-validation + A/HC/global scores": {
+    "wall_s": 0.21,
+    "peak_rss_gb": 0.241
+  },
+  "m=8: gap detection": {
+    "wall_s": 0.01,
+    "peak_rss_gb": 0.257
+  },
+  "m=9: model evaluation": {
+    "wall_s": 0.03,
+    "peak_rss_gb": 0.257
+  },
+  "m=9: experimental data": {
+    "wall_s": 0.04,
+    "peak_rss_gb": 0.257
+  },
+  "m=9: cross-validation + A/HC/global scores": {
+    "wall_s": 0.22,
+    "peak_rss_gb": 0.257
+  },
+  "m=9: gap detection": {
+    "wall_s": 0.01,
+    "peak_rss_gb": 0.28
+  },
+  "m=10: model evaluation": {
+    "wall_s": 0.03,
+    "peak_rss_gb": 0.28
+  },
+  "m=10: experimental data": {
+    "wall_s": 0.04,
+    "peak_rss_gb": 0.281
+  },
+  "m=10: cross-validation + A/HC/global scores": {
+    "wall_s": 0.26,
+    "peak_rss_gb": 0.282
+  },
+  "m=10: gap detection": {
+    "wall_s": 0.01,
+    "peak_rss_gb": 0.295
+  },
+  "m=11: model evaluation": {
+    "wall_s": 0.03,
+    "peak_rss_gb": 0.295
+  },
+  "m=11: experimental data": {
+    "wall_s": 0.04,
+    "peak_rss_gb": 0.296
+  },
+  "m=11: cross-validation + A/HC/global scores": {
+    "wall_s": 0.24,
+    "peak_rss_gb": 0.296
+  },
+  "m=11: gap detection": {
+    "wall_s": 0.01,
+    "peak_rss_gb": 0.31
+  },
+  "m=12: model evaluation": {
+    "wall_s": 0.04,
+    "peak_rss_gb": 0.31
+  },
+  "m=12: experimental data": {
+    "wall_s": 0.04,
+    "peak_rss_gb": 0.313
+  },
+  "m=12: cross-validation + A/HC/global scores": {
+    "wall_s": 0.29,
+    "peak_rss_gb": 0.313
+  },
+  "m=12: gap detection": {
+    "wall_s": 0.01,
+    "peak_rss_gb": 0.319
+  },
+  "m=13: model evaluation": {
+    "wall_s": 0.05,
+    "peak_rss_gb": 0.319
+  },
+  "m=13: experimental data": {
+    "wall_s": 0.04,
+    "peak_rss_gb": 0.32
+  },
+  "m=13: cross-validation + A/HC/global scores": {
+    "wall_s": 0.37,
+    "peak_rss_gb": 0.32
+  },
+  "m=13: gap detection": {
+    "wall_s": 0.01,
+    "peak_rss_gb": 0.345
+  },
+  "m=14: model evaluation": {
+    "wall_s": 0.06,
+    "peak_rss_gb": 0.345
+  },
+  "m=14: experimental data": {
+    "wall_s": 0.04,
+    "peak_rss_gb": 0.351
+  },
+  "m=14: cross-validation + A/HC/global scores": {
+    "wall_s": 0.53,
+    "peak_rss_gb": 0.41
+  },
+  "m=14: gap detection": {
+    "wall_s": 0.02,
+    "peak_rss_gb": 0.41
+  },
+  "m=15: model evaluation": {
+    "wall_s": 0.1,
+    "peak_rss_gb": 0.41
+  },
+  "m=15: experimental data": {
+    "wall_s": 0.04,
+    "peak_rss_gb": 0.445
+  },
+  "m=15: cross-validation + A/HC/global scores": {
+    "wall_s": 0.86,
+    "peak_rss_gb": 0.517
+  },
+  "m=15: gap detection": {
+    "wall_s": 0.02,
+    "peak_rss_gb": 0.524
+  },
+  "m=16: model evaluation": {
+    "wall_s": 0.17,
+    "peak_rss_gb": 0.524
+  },
+  "m=16: experimental data": {
+    "wall_s": 0.04,
+    "peak_rss_gb": 0.586
+  },
+  "m=16: cross-validation + A/HC/global scores": {
+    "wall_s": 1.59,
+    "peak_rss_gb": 0.736
+  },
+  "m=16: gap detection": {
+    "wall_s": 0.03,
+    "peak_rss_gb": 0.737
+  },
+  "m=17: model evaluation": {
+    "wall_s": 0.34,
+    "peak_rss_gb": 0.737
+  },
+  "m=17: experimental data": {
+    "wall_s": 0.04,
+    "peak_rss_gb": 0.862
+  },
+  "m=17: cross-validation + A/HC/global scores": {
+    "wall_s": 2.93,
+    "peak_rss_gb": 1.085
+  },
+  "m=17: gap detection": {
+    "wall_s": 0.04,
+    "peak_rss_gb": 1.085
+  },
+  "m=18: model evaluation": {
+    "wall_s": 0.63,
+    "peak_rss_gb": 1.217
+  },
+  "m=18: experimental data": {
+    "wall_s": 0.04,
+    "peak_rss_gb": 1.341
+  },
+  "m=18: cross-validation + A/HC/global scores": {
+    "wall_s": 5.71,
+    "peak_rss_gb": 1.757
+  },
+  "m=18: gap detection": {
+    "wall_s": 0.08,
+    "peak_rss_gb": 1.686
+  },
+  "m=19: model evaluation": {
+    "wall_s": 1.24,
+    "peak_rss_gb": 1.982
+  },
+  "m=19: experimental data": {
+    "wall_s": 0.04,
+    "peak_rss_gb": 1.466
+  },
+  "m=19: cross-validation + A/HC/global scores": {
+    "wall_s": 11.61,
+    "peak_rss_gb": 2.776
+  },
+  "m=19: gap detection": {
+    "wall_s": 0.14,
+    "peak_rss_gb": 2.776
+  },
+  "m=20: model evaluation": {
+    "wall_s": 2.59,
+    "peak_rss_gb": 3.715
+  },
+  "m=20: experimental data": {
+    "wall_s": 0.04,
+    "peak_rss_gb": 2.835
+  },
+  "m=20: cross-validation + A/HC/global scores": {
+    "wall_s": 23.87,
+    "peak_rss_gb": 5.074
+  },
+  "m=20: gap detection": {
+    "wall_s": 0.29,
+    "peak_rss_gb": 3.419
+  },
+  "m=21: model evaluation": {
+    "wall_s": 5.15,
+    "peak_rss_gb": 5.256
+  },
+  "m=21: experimental data": {
+    "wall_s": 0.04,
+    "peak_rss_gb": 4.461
+  },
+  "m=21: cross-validation + A/HC/global scores": {
+    "wall_s": 49.38,
+    "peak_rss_gb": 7.621
+  },
+  "m=21: gap detection": {
+    "wall_s": 0.61,
+    "peak_rss_gb": 7.61
+  },
+  "m=22: model evaluation": {
+    "wall_s": 10.54,
+    "peak_rss_gb": 8.356
+  },
+  "m=22: experimental data": {
+    "wall_s": 0.04,
+    "peak_rss_gb": 6.828
+  },
+  "m=22: cross-validation + A/HC/global scores": {
+    "wall_s": 103.58,
+    "peak_rss_gb": 9.659
+  },
+  "m=22: gap detection": {
+    "wall_s": 1.38,
+    "peak_rss_gb": 8.833
+  },
+  "m=22: NN training/export/diagnostics": {
+    "wall_s": 862.55,
+    "peak_rss_gb": 7.82
+  }
+}

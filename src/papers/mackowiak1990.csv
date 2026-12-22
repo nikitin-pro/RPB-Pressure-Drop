@@ -1,0 +1,42 @@
+Packing,Material,σ_p [N/m],D_pn (m),a_p (m^2/m^3),epsilon (m^3/m^3),mu,C_fl
+Pall rings,Metal (V2A),0.075,0.015,360,0.936,0.5,0.5
+Pall rings,Metal (V2A),0.075,0.025,215,0.942,0.5,0.5
+Pall rings,Metal (V2A),0.075,0.035,145,0.948,0.5,0.5
+Pall rings,Metal (V2A),0.075,0.05,110,0.952,0.5,0.5
+Pall rings,Metal (V2A),0.075,0.08,78,0.96,0.5,0.5
+Pall rings,Metal (V2A),0.075,0.058,105,0.97,0.3,0.5
+Pall rings,Ceramic,0.061,0.025,220,0.73,0.572,0.5
+Pall rings,Ceramic,0.061,0.05,120,0.77,0.572,0.5
+Bialecki rings,Metal,0.075,0.025,225,0.945,0.5,0.5
+Bialecki rings,Metal,0.075,0.035,155,0.95,0.5,0.5
+Bialecki rings,Metal,0.075,0.0535,110,0.965,0.5,0.5
+Top-Pak (type VFF),Metal no. 1,0.075,0.045,105,0.975,0.37,0.5
+Top-Pak (type VFF),Metal no. 1,0.075,0.045,105,0.956,0.37,0.5
+Top-Pak (type VFF),Metal no. 2,0.075,0.08,75,0.98,0.27,0.5
+VSP rings (type VFF),Metal no. 1,0.075,0.032,200,0.972,0.27,0.5
+VSP rings (type VFF),Metal no. 2,0.075,0.05,104,0.98,0.27,0.5
+Raschig rings,Ceramic,0.061,0.015,292,0.667,1,0.5
+Raschig rings,Ceramic,0.061,0.025,177,0.693,1,0.5
+Raschig rings,Ceramic,0.061,0.035,140,0.71,1,0.5
+Raschig rings,Ceramic,0.061,0.05,98,0.73,1,0.5
+Intalox saddles,Ceramic 1 in.,0.061,0.025,197,0.704,0.705,0.5
+Intalox saddles,Ceramic 1.5 in.,0.061,0.038,133,0.743,0.705,0.5
+Intalox saddles,Ceramic 2 in.,0.061,0.05,99,0.77,0.705,0.5
+IMTP,Metal,0.075,0.04,128.7,0.984,0.273,0.5
+I-13 rings,Metal,0.075,0.025,218.5,0.948,0.562,0.5
+Glitsch rings,Metal no. 1A,0.075,0.025,234.7,0.971,0.247,0.5
+CMR 304,Metal no. 1.5A,0.075,0.034,177.1,0.974,0.247,0.5
+CMR 304,Turbo no. 1.5A,0.075,0.034,170.4,0.974,0.247,0.5
+Hiflow rings (type Rauschert),Metal,0.075,0.028,185,0.965,0.268,0.55
+Hiflow rings (type Rauschert),Metal,0.075,0.058,97.3,0.976,0.165,0.55
+Hiflow rings (type Rauschert),Ceramic,0.061,0.02,280,0.763,0.408,0.55
+Hiflow rings (type Rauschert),Ceramic,0.061,0.038,110,0.831,0.502,0.55
+Hiflow rings (type Rauschert),Ceramic,0.061,0.05,71.6,0.815,0.502,0.55
+Hiflow rings (type Rauschert),Ceramic,0.061,0.075,56.8,0.86,0.37,0.55
+New Hiflow rings (1988),Ceramic,0.061,0.02,235,9.72,0.5,0.55
+New Hiflow rings (1988),Ceramic,0.061,0.038,121.5,0.785,0.5,0.55
+New Hiflow rings (1988),Ceramic,0.061,0.075,63,0.783,0.315,0.55
+Raschig rings,Metal,0.075,0.015,350,0.92,2,0.41
+Raschig rings,Metal,0.075,0.025,220,0.92,2,0.41
+Raschig rings,Metal,0.075,0.035,150,0.93,2,0.41
+Raschig rings,Metal,0.075,0.05,110,0.95,2,0.41

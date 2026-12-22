@@ -1,0 +1,17 @@
+D_p [mm],D [mm],L [mm],ϕ_s [-],ε [-],U_s [m/s],ΔP [Pa]
+10,50,100,0.9,0.4,1.0,56
+# Optional independent redundancy columns:,,,,,,
+# G_m [g/s],G_v [m3/h],A_cs [m2],P_in [Pa],P_out [Pa],T_G [°C],,,
+# rho_G [kg/m3],mu_G [Pa*s],Admitted,,,,,,
+# velocity_state: outlet (default) or inlet — where U_s was measured,,,,,,
+# Global gas state (defaults for cells left empty) goes in YAML:,,,,,
+#   gas_state: {P_out: Pa abs, T_G: °C, rho_G: kg/m3, mu_G: Pa·s},,,,,
+# Admission is per row: CSV value overrides YAML. Rows with T outside,,,,,
+#   25±10 °C or rho/mu outside ±5% of air are excluded; no YAML if none,,,,,
+#   survive. The processor writes Admitted=true/false after the dry run.,,,,,
+# P_out must be uniform across admitted rows. P_in = P_out + ΔP is derived,,,,,
+#   per row when velocity_state is inlet and P_in is not reported.,,,,,
+# Every data column needs a recognized unit suffix. Prefixes such as,,,,,
+#   mm, cm, kPa, m3/h are converted; unknown units abort the import.,,,,,
+# Rows missing required inputs or ΔP are dropped at import.,,,,,
+# Run: python exp_data/_exp_data_processor.py  (interactive YAML setup),,,,,

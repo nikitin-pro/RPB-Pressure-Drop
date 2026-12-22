@@ -1,0 +1,28 @@
+Material,Shape,σ_p [N/m],D_pn [m],a_p [m^2/m^3],epsilon [-],C1,C2,C3,Reference
+Ceramic,Raschig Rings,0.061,0.01,472,0.655,48,8,2,29
+Ceramic,Raschig Rings,0.061,0.01,327,0.657,10,8,1.8,28
+Ceramic,Raschig Rings,0.061,0.015,314,0.676,48,10,2.3,23
+Ceramic,Raschig Rings,0.061,0.015,264,0.698,48,8,2,29
+Ceramic,Raschig Rings,0.061,0.03,137,0.775,48,8,2,24
+Ceramic,Raschig Rings,0.061,0.035,126,0.773,48,8,2.15,24
+Ceramic,Pall Rings,0.061,0.025,192,0.742,10,3,1.2,24
+Ceramic,Pall Rings,0.061,0.025,219,0.744,1,4,1,26
+Ceramic,Pall Rings,0.061,0.035,139,0.773,33,7,1.4,24
+Ceramic,Pall Rings,0.061,0.035,165,0.76,1,6,1.1,26
+Ceramic,Reflux Rings,0.061,0.05,120,0.78,75,15,1.6,25
+Ceramic,Hiflow Rings,0.061,0.02,291,0.75,10,5,1.1,27
+Ceramic,Berl Saddles,0.061,0.015,300,0.561,32,6,0.9,23
+Ceramic,Berl Saddles,0.061,0.035,133,0.75,33,14,1,24
+Ceramic,Intalox Saddles,0.061,0.02,300,0.672,30,6,1.4,23
+Ceramic,Intalox Saddles,0.061,0.025,183,0.732,32,7,1,24
+Ceramic,Intalox Saddles,0.061,0.035,135,0.76,30,6,1.2,24
+Ceramic,Torus Saddles,0.061,0.025,255,0.73,19,1,0.85,26
+Ceramic,Torus Saddles,0.061,0.05,120,0.75,10,8,0.75,26
+Metal,Raschig Rings,0.075,0.012,416,0.94,60,1,7.5,29
+Metal,Raschig Rings,0.075,0.015,317,0.924,40,1,6,29
+Metal,Pall Rings,0.075,0.025,215,0.94,0.05,1,3,24
+Metal,Pall Rings,0.075,0.035,130,0.95,0.1,0.1,2.1,24
+Metal,Bialecki Rings,0.075,0.025,225,0.94,50,7,2.5,22
+Metal,Nutter Rings,0.075,0.05,96.5,0.978,1,1,2.65,31
+Metal,Cascade Mini Rings,0.075,0.025,230,0.96,-2,-2,2,19
+Metal,Supersaddles,0.075,0.025,165,0.978,1,1.6,2.1,24
