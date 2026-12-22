@@ -10,5 +10,6 @@ data/
 models/*.pt2
 models/*.pt
 sync-wiki.sh
+wiki/
 *.npz
 reports/report_images/coverage_profiles.csv
