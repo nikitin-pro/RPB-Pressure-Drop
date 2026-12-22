@@ -31,7 +31,7 @@ Both declare the control parameter $`\zeta=Re_m=\frac{\rho_G U_s D_p}{\mu_G(1-\v
 
 | <img src="src/a-rule-routine.svg" alt="A-type rule routine" width="75%"> |
 |:--:|
-| *A-type rule routine.* |
+| *A-type rule routine* |
 
 **Safety gates.** A rule scores a point only if: input/output contexts match; $`\ge40`$ active points exist for a 40-point neighborhood; the output is finite; and the rule declares a target output present in the dataset. Active points are $`\mathcal{N}_\text{active}=\{i\in\mathcal{I}_\text{cons}:y_i\text{ finite}\}`$, restricted per rule to its regime band.
 

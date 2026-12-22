@@ -65,7 +65,7 @@ assuming venting to atmosphere ($`P_\text{out}=P_\text{atm}`$).
 
 | <img src="src/models-coverage.svg" alt="Models coverage" width="100%"> |
 |:--:|
-| *Packed bed design space coverage by existing semi-empirical correlations, with confirmation by the full text of publications.* |
+| *Packed bed design space coverage by existing semi-empirical correlations, with confirmation by the full text of publications* |
 
 ## Nomenclature
 

@@ -8,7 +8,7 @@ The composite surrogate combines three neural networks. A **baseline** network r
 
 | <img src="src/composite-principle.svg" alt="Composite principle" width="60%"> |
 |:--:|
-| *Augmenting baseline predictions (two competing champions) with a residual network supported by two independent facilities.* |
+| *Augmenting baseline predictions (two competing champions) with a residual network supported by two independent facilities* |
 
 ## Why this construction
 
@@ -20,7 +20,7 @@ Inputs come from the design space; baseline targets from the champion solution; 
 
 | <img src="src/nn-architecture.svg" alt="Training workflow" width="100%"> |
 |:--:|
-| *Neural network training workflow with dataset sources.* |
+| *Neural network training workflow with dataset sources* |
 
 ## Using the surrogate
 

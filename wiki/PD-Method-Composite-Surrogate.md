@@ -14,7 +14,7 @@ The production model combines all three into one artifact with embedded preproce
 
 | <img src="src/nn-architecture.svg" alt="NN training workflow" width="100%"> |
 |:--:|
-| *Neural network training workflow with dataset sources.* |
+| *Neural network training workflow with dataset sources* |
 
 ## Parameter processing
 
@@ -34,7 +34,7 @@ with $`\delta_\text{ref}=\max(q_{0.1}(|\delta|),s_\min)`$ and $`s_\text{res}=\ma
 
 | <img src="src/parameter-processing.svg" alt="Parameter processing" width="100%"> |
 |:--:|
-| *Parameter processing algorithm.* |
+| *Parameter processing algorithm* |
 
 ## Training
 
@@ -78,7 +78,7 @@ The residual network shapes the baseline predictions into the served composite o
 
 | <img src="src/composite-principle.svg" alt="Composite principle" width="50%"> |
 |:--:|
-| *Augmenting baseline predictions (two competing champions) with a residual network (two independent facilities) to obtain the composite output.* |
+| *Augmenting baseline predictions (two competing champions) with a residual network (two independent facilities) to obtain the composite output* |
 
 ## Nomenclature
 
