@@ -12,10 +12,9 @@ Three single-output networks are trained on positions where the champion returns
 
 The production model combines all three into one artifact with embedded preprocessing.
 
-<figure>
-  <img src="src/nn-architecture.svg" alt="NN training workflow" width="100%">
-  <figcaption><i>Neural network training workflow with dataset sources.</i></figcaption>
-</figure>
+| <img src="src/nn-architecture.svg" alt="NN training workflow" width="100%"> |
+|:--:|
+| *Neural network training workflow with dataset sources.* |
 
 ## Parameter processing
 
@@ -33,10 +32,9 @@ giving a smooth linear-to-log transition and a dimensionless output with roughly
 
 with $`\delta_\text{ref}=\max(q_{0.1}(|\delta|),s_\min)`$ and $`s_\text{res}=\max(1.4826\,\text{median}|\psi_\text{res}|,\,0.01)`$ (median about zero, training residuals only). All transform statistics are computed on training splits only and applied unchanged to validation/test/production.
 
-<figure>
-  <img src="src/parameter-processing.svg" alt="Parameter processing" width="100%">
-  <figcaption><i>Parameter processing algorithm.</i></figcaption>
-</figure>
+| <img src="src/parameter-processing.svg" alt="Parameter processing" width="100%"> |
+|:--:|
+| *Parameter processing algorithm.* |
 
 ## Training
 
@@ -78,10 +76,9 @@ The baseline is weighted by pre-support validity $`v_{\mathrm{phys},i}^{(m^*)}`$
 
 The residual network shapes the baseline predictions into the served composite output. The figure below illustrates a 1D slice: two competing champions form the baseline, two independent facilities provide four residual-training points, and the residual augments the baseline into the final output. Outside data support the global residual vanishes and the output reduces to the validated baseline.
 
-<figure>
-  <img src="src/composite-principle.svg" alt="Composite principle" width="50%">
-  <figcaption><i>Augmenting baseline predictions (two competing champions) with a residual network (two independent facilities) to obtain the composite output.</i></figcaption>
-</figure>
+| <img src="src/composite-principle.svg" alt="Composite principle" width="50%"> |
+|:--:|
+| *Augmenting baseline predictions (two competing champions) with a residual network (two independent facilities) to obtain the composite output.* |
 
 ## Nomenclature
 

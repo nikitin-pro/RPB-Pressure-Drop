@@ -82,10 +82,9 @@ Every pressure drop correlation implemented in the framework, with its formulati
 
 **[9]** O'Neill, K., & Benyahia, F. (1997). Packed bed systems: An insight into more flexible design. In Proceedings of the IChemE Research Event/The Jubilee Research Event (pp. 1253–1256). Institution of Chemical Engineers.
 
-<figure>
-  <img src="src/models-coverage.svg" alt="Models coverage" width="100%">
-  <figcaption><i>Packed bed design space coverage by existing semi-empirical correlations with confirmation by the full text of publications</i></figcaption>
-</figure>
+| <img src="src/models-coverage.svg" alt="Models coverage" width="100%"> |
+|:--:|
+| *Packed bed design space coverage by existing semi-empirical correlations with confirmation by the full text of publications* |
 
 ## Conventions
 

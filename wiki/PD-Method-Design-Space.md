@@ -63,10 +63,9 @@ The source-model output (pressure drop) constitutes a machine-learning dataset w
 
 assuming venting to atmosphere ($`P_\text{out}=P_\text{atm}`$).
 
-<figure>
-  <img src="src/models-coverage.svg" alt="Models coverage" width="100%">
-  <figcaption><i>Packed bed design space coverage by existing semi-empirical correlations, with confirmation by the full text of publications.</i></figcaption>
-</figure>
+| <img src="src/models-coverage.svg" alt="Models coverage" width="100%"> |
+|:--:|
+| *Packed bed design space coverage by existing semi-empirical correlations, with confirmation by the full text of publications.* |
 
 ## Nomenclature
 
