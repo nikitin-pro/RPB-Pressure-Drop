@@ -1,6 +1,6 @@
 # Cross-validation framework for dry randomly packed beds
 
-[![DOI](https://zenodo.org/badge/DOI.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
+[![DOI](https://zenodo.org/badge/github/1506707035.svg)](https://doi.org/10.5281/zenodo.25519257)
 
 A computational framework for pressure drop estimation in dry randomly packed beds. Instead of introducing a new correlation, the framework cross-checks 49 existing semi-empirical correlations against each other and against 2339 experimental data points over a Sobol-sampled 6-dimensional design space, maps blind spots where no model is reliable, and trains a composite neural surrogate with an embedded validity signal.
 
@@ -57,4 +57,4 @@ Apache 2.0 — see [LICENSE.txt](LICENSE.txt).
 
 If you use this framework in your research, please cite:
 
-> Nikitin, M. (2026). Cross-validation framework for dry randomly packed beds (Version v1.0). Zenodo. DOI: 10.5281/zenodo.XXXXXXX
+> Nikitin, M. (2026). Cross-validation framework for dry randomly packed beds (Version v1.0). Zenodo. DOI: [10.5281/zenodo.25519257](https://doi.org/10.5281/zenodo.25519257)
