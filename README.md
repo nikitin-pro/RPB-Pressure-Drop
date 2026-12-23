@@ -4,7 +4,11 @@
 
 A computational framework for pressure drop estimation in dry randomly packed beds. Instead of introducing a new correlation, the framework cross-checks 49 existing semi-empirical correlations against each other and against 2339 experimental data points over a Sobol-sampled 6-dimensional design space, maps blind spots where no model is reliable, and trains a composite neural surrogate with an embedded validity signal.
 
-Full documentation: the repository [wiki](https://github.com/nikitin-pro/RPB-Pressure-Drop/wiki) (start with [Overview](https://github.com/nikitin-pro/RPB-Pressure-Drop/wiki/PD-Overview)).
+<p align="center">
+  <a href="https://github.com/nikitin-pro/RPB-Pressure-Drop/wiki/PD-Overview"><img src="https://img.shields.io/badge/wiki-basic%20documentation-blue?style=flat" alt="Documentation"></a><br>
+  <a href="https://github.com/nikitin-pro/RPB-Pressure-Drop/wiki/PD-Method-Overview"><img src="https://img.shields.io/badge/wiki-method%20description-orange?style=flat" alt="Method description"></a><br>
+  <a href="https://github.com/nikitin-pro/RPB-Pressure-Drop/wiki/PD-Contributing"><img src="https://img.shields.io/badge/wiki-contributing-green?style=flat" alt="Contributing"></a>
+</p>
 
 ## Installation
 
